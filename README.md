@@ -1,35 +1,86 @@
-<img alt="Mino. Open to AI product and AI engineering roles. Self-taught AI builder. I ship real products with Claude. Remote or hybrid, Europe; French and English. On the right, the four projects as small floating voxel islands joined by a dotted path: 01 Minvris, a room with a PC tower and a glowing voice orb; 02 Loup-Garou Ultimate, a snowy village around a fire; 03 The game team, a workshop with a red review gate; 04 CroupierMental, a roulette table with a phone standing on it." src="assets/v5/hero-dark.png" width="100%">
+<p><picture><source media="(prefers-reduced-motion: reduce) and (max-width: 767px)" srcset="assets/v7/hero-m-still.webp"><source media="(prefers-reduced-motion: reduce)" srcset="assets/v7/hero-still.webp"><source media="(max-width: 767px)" srcset="assets/v7/hero-m.webp"><img alt="Mino. I make games and tools, with Claude. Self-taught, in France. Looking for a job in a game studio or in AI. Behind the text, footage from Night Guest: a white owl flies through a misty valley at night, towards a snowy village." src="assets/v7/hero.webp" width="100%"></picture></p>
 
-I'm Mino, 20, in France. I built Minvris, a voice assistant that runs entirely on one RTX 3090. I decide what to build, set the bar and check the result; Claude writes a lot of the code with me.
+I'm Mino, 20. I've been the kid at the computer, looking for solutions, for as long as I can remember. When something gets in my way, I build the fix. I decide what to make, I set the bar and I check the result, and Claude writes a lot of the code with me. Most of this page was shot inside my own games.
 
-**Looking for an AI product or AI engineering role**, remote or hybrid in Europe. French and English. Reach me at [lounespro06@gmail.com](mailto:lounespro06@gmail.com).
+**I'm looking for a job in a game studio, or in AI product and engineering**, remote or hybrid in Europe. I speak French and English. Write to me at [lounespro06@gmail.com](mailto:lounespro06@gmail.com).
 
-### Work
+<h3><picture><source media="(prefers-reduced-motion: reduce) and (max-width: 767px)" srcset="assets/v7/title-night-guest-m-still.webp"><source media="(prefers-reduced-motion: reduce)" srcset="assets/v7/title-night-guest-still.webp"><source media="(max-width: 767px)" srcset="assets/v7/title-night-guest-m.webp"><img alt="Night Guest" src="assets/v7/title-night-guest.webp" width="100%"></picture></h3>
 
-<p align="center">
-  <img src="assets/v5/card-minvris.png" width="400" alt="01, local AI agent on my own GPU: Minvris. My own AI assistant. It listens, talks back and uses tools, all on one RTX 3090 on my desk. Risky actions wait for my approval. 589 commits, August to November 2026. The picture shows my room on a floating island: the PC tower, labelled RTX 3090, no cloud, and the glowing voice orb. I say: Fix the failing test. Minvris answers with an Approval needed card for edit_file on tests/conftest.py, with Allow once and Deny buttons; the cursor is on Allow once. Python, Ollama, MCP, evals graded by code.">
-  <img src="assets/v5/card-mod.png" width="400" alt="02, Minecraft mod for my community: Loup-Garou Ultimate. Werewolf in Minecraft with no game master. The mod decides who hears whom: by day everyone, at night only the wolves. The dead still hear the living, but only the dead hear them. The picture shows the snowy village at night: the villagers' microphones are cut, a red line joins the two red-eyed wolves (Night: wolves hear only each other), and on a small islet beside it two pale dead players talk to each other (Dead: only the dead hear you). Java, Fabric 1.21.1, 410 classes, version 2.2.8.">
-</p>
-<p align="center">
-  <img src="assets/v5/card-team.png" width="400" alt="03, Unity game, volunteers: the game team. The mod is turning into a 3D social-horror game in Unity, and I lead the volunteer team making it. I set the written bar; Claude reviews every pull request against it. The decisions stay mine. The picture shows a floating workshop: three volunteers at a table with laptops, a pull request leaving one of them, and a stone gate lit red, labelled Claude reviews every PR, where the change is scanned before it joins the blocks of the game. I stand in front holding the written bar. Unity, C#, .NET 8 tests, in progress.">
-  <a href="https://github.com/Mino-06/MentalCROUPIER"><img src="assets/v5/card-croupier.png" width="400" alt="04, mental-math trainer, public: CroupierMental. I built it when I was a croupier, to practise payouts. When I redesigned it, I checked it against the original on 420,000 generated questions: same answers every time. The picture shows a roulette table on a floating island. My old job: the dealer, and a player saying Pay me! for 10 chips straight up on 17. My app: a phone standing on the table, where the payout 350 is marked correct. One offline HTML file, French and English."></a>
-</p>
+<p><a href="https://nightguest.net/fr/"><picture><source media="(prefers-reduced-motion: reduce) and (max-width: 767px)" srcset="assets/v7/night-guest-m-still.webp"><source media="(prefers-reduced-motion: reduce)" srcset="assets/v7/night-guest-still.webp"><source media="(max-width: 767px)" srcset="assets/v7/night-guest-m.webp"><img alt="Short film from the game. Title over a full moon: Night Guest, werewolf, played in first person. The guillotine at dusk: by day, you argue and vote. A tent lit from inside, in the forest: by night, some of you go out. Two hands on a barred door: the others hold the door. An owl above the village: the dead fly over it all." src="assets/v7/night-guest.webp" width="100%"></picture></a></p>
 
-<sub>Minvris, the mod and the game are in private repositories. CroupierMental's source is public. On a call I'll open the private code and walk you through it.</sub>
+I stream, and I wanted to play Werewolf with my viewers. Nothing I found felt right. And the classic game has holes: the wolves can't talk to each other, and the night is endless when you're a villager. So I'm making the version where nobody gets bored. Even the dead stay in, as animals. That's one of the ideas I'm proudest of.
 
-### The path
+It's a PC game in Unity, with 28 roles and two game modes, and I lead the volunteer team that makes it. It's still in development, and so is [its website](https://nightguest.net/fr/) (in French).
 
-- **2017–2019** · Founded Mini-RP, a Garry's Mod roleplay server: 10 to 20 players a day, 32 at peak. I configured the scripts and led the staff.
-- **2020–2023** · Ran a FiveM server for GTA V roleplay, about 30 players a day.
-- **One year** · Casino croupier. I built CroupierMental to drill the payouts.
-- **Last two years** · Building with Claude every day: Loup-Garou Ultimate, CroupierMental's redesign, the game team.
-- **Aug–Nov 2026** · Minvris, 589 commits.
-- **Now** · Leading the game team, volunteers from my 5,700-member Discord, and looking for an AI role.
+With thanks to Skynox, who helps with the code of the missions, to Nyropsa, who lent a hand at the start (reworked since), and to Obscene, for an idea for the soundtrack.
 
-### Tools
+**How do you move a game to a new engine without breaking its rules?** Some bugs are too small to notice by playing. Here, the Hunter's death was announced a moment before the game remembered he could still shoot. So the Java version and the C# port play the same games from the same seeds, and every line has to match. The comparison found it in 107 games out of 500. After the fix: 3,000 games, 2,866,268 lines, no difference.
 
-**AI and backend:** Python, FastAPI, Ollama, faster-whisper, Piper, ChromaDB, MCP, evals in CI<br>
-**Games and mods:** Java (Fabric), C# (Unity, .NET 8)<br>
-**Web:** HTML, CSS, JavaScript
+<p><picture><source media="(prefers-reduced-motion: reduce) and (max-width: 767px)" srcset="assets/v7/engine-m-still.webp"><source media="(prefers-reduced-motion: reduce)" srcset="assets/v7/engine-still.webp"><source media="(max-width: 767px)" srcset="assets/v7/engine-m.webp"><img alt="A short film. On the left, a Minecraft village; on the right, the village of Night Guest. Same rules, rewritten: what did we break? Both play the same game, and each event is compared on a strip of paper. Then the Hunter dies. The mod says he will shoot. Ours forgot to say it. 500 games, played twice: 107 disagreed, always about the Hunter. Two lines were in the wrong order. Fixed, and played again: 3,000 games, 2,866,268 lines compared, 0 differences. Two engines: the block village on the left, Night Guest on the right. One game: the two halves snap together around the same fire." src="assets/v7/engine.webp" width="100%"></picture></p>
 
-[lounespro06@gmail.com](mailto:lounespro06@gmail.com)
+**Hiding the roles isn't enough. Silence talks too.** The host never sends a player what that player shouldn't know. But a packet that arrives at the wrong moment can still tell you that someone just acted. So all night long, every player gets 540 bytes every 40 milliseconds, whether the village sleeps or six wolves are talking. A test replays the first night with the others' roles reshuffled, and checks that a villager gets the same bytes at the same times.
+
+<p><picture><source media="(prefers-reduced-motion: reduce) and (max-width: 767px)" srcset="assets/v7/anti-cheat-m-still.webp"><source media="(prefers-reduced-motion: reduce)" srcset="assets/v7/anti-cheat-still.webp"><source media="(max-width: 767px)" srcset="assets/v7/anti-cheat-m.webp"><img alt="A short film set in the village of Night Guest, at night. Eight players get eight secret roles, and one of them is the werewolf. An unprotected game sends every card to your computer, face down. A cheater shines a torch on them, finds the werewolf, game over. Night Guest sends you one card, yours; the others never leave the host. The cheater looks again: nothing. Side by side: every role to steal, nothing to steal. You can't steal what was never sent." src="assets/v7/anti-cheat.webp" width="100%"></picture></p>
+
+**Measure first, then pick the smallest fix.** We could have rewritten how the forest is built. Unity already had the tools, so we switched them on, then turned them off and on again in the middle of the same game, to measure the forest alone. About three times fewer orders, same picture.
+
+<p><picture><source media="(prefers-reduced-motion: reduce) and (max-width: 767px)" srcset="assets/v7/forest-m-still.webp"><source media="(prefers-reduced-motion: reduce)" srcset="assets/v7/forest-still.webp"><source media="(max-width: 767px)" srcset="assets/v7/forest-m.webp"><img alt="A short film set in the snowy forest of Night Guest: 6,900 fir trees. To draw it, your processor gives orders: one per tree, another for its shadow. A small clerk labelled Processor hands out paper orders, and real trees from the game pop up one by one, until 14,927 orders for a single picture bury the desk. So we wrote a better order. One stamp, and the whole forest stands up. Identical trees: one order. Trees hidden by a house: no order at all. For the village square at night on low settings, 14,927 orders become 4,882. Same forest, a third of the orders." src="assets/v7/forest.webp" width="100%"></picture></p>
+
+**Looks.** We rebuild things until they're right. Same path, same forest, one pass later:
+
+<p><picture><source media="(max-width: 767px)" srcset="assets/v7/before-after-m.webp"><img alt="Two captures of the same forest path. Before: bright green, fan-shaped fir branches. After: dark trunks, and branches weighed down by snow." src="assets/v7/before-after.webp" width="100%"></picture></p>
+
+<h3><picture><source media="(prefers-reduced-motion: reduce) and (max-width: 767px)" srcset="assets/v7/title-mod-m-still.webp"><source media="(prefers-reduced-motion: reduce)" srcset="assets/v7/title-mod-still.webp"><source media="(max-width: 767px)" srcset="assets/v7/title-mod-m.webp"><img alt="Loup-Garou Ultimate, my Minecraft mod" src="assets/v7/title-mod.webp" width="100%"></picture></h3>
+
+<p><picture><source media="(prefers-reduced-motion: reduce) and (max-width: 767px)" srcset="assets/v7/mod-m-still.webp"><source media="(prefers-reduced-motion: reduce)" srcset="assets/v7/mod-still.webp"><source media="(max-width: 767px)" srcset="assets/v7/mod-m.webp"><img alt="A short film in a Minecraft village built of blocks. Night falls, and you, the player in yellow, close your eyes. With one voice chat, you hear the wolves choose their victim: game over, on night one. So I built a mod that sorts the voices. Who may hear this wolf? It asks for each player, and only the other wolf gets a yes. Same night, and you hear nothing. Then the wolf eats you. The dead hear everyone. In the morning the wolf lies, you shout it is him, and the living never hear the dead." src="assets/v7/mod.webp" width="100%"></picture></p>
+
+**In a game of secrets, the voice chat is the biggest leak.** The mod decides, moment by moment, who may hear who. The hard part is the in-between: a Hunter who has just died still has to shoot, and for a moment he could hear the dead, who know everything. That hole was real. It is closed.
+
+Night Guest started here, as a mod for my community. It runs the whole game by itself. People loved it, and I kept hitting the limits of Minecraft, so I took the leap and started a real game. Java, Fabric 1.21.1, 410 classes.
+
+<h3><picture><source media="(prefers-reduced-motion: reduce) and (max-width: 767px)" srcset="assets/v7/title-case-rush-m-still.webp"><source media="(prefers-reduced-motion: reduce)" srcset="assets/v7/title-case-rush-still.webp"><source media="(max-width: 767px)" srcset="assets/v7/title-case-rush-m.webp"><img alt="Case Rush, my game on Roblox" src="assets/v7/title-case-rush.webp" width="100%"></picture></h3>
+
+<p><a href="https://www.roblox.com/games/112870123805385/Case-Rush-Open-Cases-Unbox-Knives"><picture><source media="(prefers-reduced-motion: reduce) and (max-width: 767px)" srcset="assets/v7/case-rush-m-still.webp"><source media="(prefers-reduced-motion: reduce)" srcset="assets/v7/case-rush-still.webp"><source media="(max-width: 767px)" srcset="assets/v7/case-rush-m.webp"><img alt="Case Rush, my game on Roblox. Live, in seven languages. A street of the game turns from day to night. Three smaller captures show a golden chicken, the rooftops and a hidden treasure." src="assets/v7/case-rush.webp" width="100%"></picture></a></p>
+
+A collecting game where you open cases, fill albums and explore a desert city. Credits are free and fictional. The server makes every draw, and the player's screen only plays the animation. More than 2,300 automated tests check the rules. **[Play it on Roblox](https://www.roblox.com/games/112870123805385/Case-Rush-Open-Cases-Unbox-Knives)**
+
+Two private prototypes came along the way:
+
+<p><picture><source media="(max-width: 767px)" srcset="assets/v7/prototypes-m.webp"><img alt="Two Roblox prototypes. Holiday Protest: your crowd follows you through Paris, up to 300 on screen. Strike Tycoon: twelve food stands, and a strike to feed." src="assets/v7/prototypes.webp" width="100%"></picture></p>
+
+<h3><picture><source media="(prefers-reduced-motion: reduce) and (max-width: 767px)" srcset="assets/v7/title-tools-m-still.webp"><source media="(prefers-reduced-motion: reduce)" srcset="assets/v7/title-tools-still.webp"><source media="(max-width: 767px)" srcset="assets/v7/title-tools-m.webp"><img alt="Tools I needed" src="assets/v7/title-tools.webp" width="100%"></picture></h3>
+
+<p><picture><source media="(prefers-reduced-motion: reduce) and (max-width: 767px)" srcset="assets/v7/minvris-m-still.webp"><source media="(prefers-reduced-motion: reduce)" srcset="assets/v7/minvris-still.webp"><source media="(max-width: 767px)" srcset="assets/v7/minvris-m.webp"><img alt="A short film on a wooden desk. You ask an AI to tidy your desk: 24 folders go through the shredder, and it says All done! The work was in there. Everything rewinds. So mine asks before it acts: an orange sphere sends its orders through a gate. Read notes: it just does it. Edit a file: it waits for my yes, on a real screen of the app. Delete 24 folders: three minutes without an answer means no. Open passwords: never. It thinks on my own graphics card. Minvris, the assistant that asks first." src="assets/v7/minvris.webp" width="100%"></picture></p>
+
+**An AI that can act will one day say “done” when it isn't.** So Minvris, my own assistant, doesn't get the last word. Anything risky waits for my yes, silence counts as a no, and when it claims it changed a file, the code checks the file on the disk. It listens, answers out loud and uses tools, all on the graphics card in my PC. 589 commits, from August to November 2026. Python, Ollama, MCP, and evals graded by code.
+
+<p><picture><source media="(prefers-reduced-motion: reduce) and (max-width: 767px)" srcset="assets/v7/swarm-m-still.webp"><source media="(prefers-reduced-motion: reduce)" srcset="assets/v7/swarm-still.webp"><source media="(max-width: 767px)" srcset="assets/v7/swarm-m.webp"><img alt="A short film made of letters. An AI, a green text cursor with eyes, writes a page fast. A second one, purple, writes in the same file: they erase each other until nothing is readable, and both say Done! So in SWARM: one file, one AI. The first takes the file, the second is refused and works somewhere else. If an AI crashes with a file in hand, 15 silent minutes free it. Then six AIs fill six files at once, and everyone sees who does what. SWARM, by Ryan and me. Many AIs, one project." src="assets/v7/swarm.webp" width="100%"></picture></p>
+
+**Locking a file is easy. The real question is who unlocks it when the AI that holds it crashes.** In **SWARM**, a file belongs to one AI at a time, and 15 minutes of silence give it back. Everyone sees who is doing what, people and AIs alike. Ryan carries most of this project, and we work on it together.
+
+<p><a href="https://github.com/Mino-06/MentalCROUPIER"><picture><source media="(prefers-reduced-motion: reduce) and (max-width: 767px)" srcset="assets/v7/croupier-m-still.webp"><source media="(prefers-reduced-motion: reduce)" srcset="assets/v7/croupier-still.webp"><source media="(max-width: 767px)" srcset="assets/v7/croupier-m.webp"><img alt="CroupierMental, a mental-math trainer. I used to deal roulette, I built this to practise payouts. A recording of the app on a phone: it asks for payouts, the answers are typed in, and each one is marked correct." src="assets/v7/croupier.webp" width="100%"></picture></a></p>
+
+I was a casino croupier, and I needed one place to practise with nothing around to distract me. So I built **CroupierMental**. It's one HTML file that works offline, with no dependencies. The app is in French, and [the source is public](https://github.com/Mino-06/MentalCROUPIER).
+
+<p><picture><source media="(prefers-reduced-motion: reduce) and (max-width: 767px)" srcset="assets/v7/mino-hub-m-still.webp"><source media="(prefers-reduced-motion: reduce)" srcset="assets/v7/mino-hub-still.webp"><source media="(max-width: 767px)" srcset="assets/v7/mino-hub-m.webp"><img alt="A short film. A small blue robot keeps the door of a snowy house called MINO HUB. More than 5,000 people, one door: everyone gets a welcome, in French or in English. A raid? The door shuts. And every day, a copy of everything. MINO HUB, my Discord bot." src="assets/v7/mino-hub.webp" width="100%"></picture></p>
+
+**MINO HUB** is the bot I built for my Discord community of more than 5,000 members: a welcome in two languages, moderation, raid protection and daily backups. It runs on Node.js. Case Rush has its own bot, in Python, to look after the game's servers from Discord.
+
+**MINO Control** came from wanting to play with my viewers. I host my own Minecraft and Garry's Mod servers, and this is the panel I made to start them in one click and keep an eye on the whole machine. Node.js, SQLite, Linux.
+
+<h3><picture><source media="(prefers-reduced-motion: reduce) and (max-width: 767px)" srcset="assets/v7/title-path-m-still.webp"><source media="(prefers-reduced-motion: reduce)" srcset="assets/v7/title-path-still.webp"><source media="(max-width: 767px)" srcset="assets/v7/title-path-m.webp"><img alt="How I got here" src="assets/v7/title-path.webp" width="100%"></picture></h3>
+
+<p><picture><source media="(prefers-reduced-motion: reduce) and (max-width: 767px)" srcset="assets/v7/path-m-still.webp"><source media="(prefers-reduced-motion: reduce)" srcset="assets/v7/path-still.webp"><source media="(max-width: 767px)" srcset="assets/v7/path-m.webp"><img alt="A white paper owl flies over a winter night, from one year to the next. 2017 to 2019: I open my first server, Mini-RP, and twenty windows light up. 2020 to 2023: a bigger one, on FiveM, and thirty windows. One year: casino croupier, in front of a roulette wheel. The last two years: I build with Claude, every single day. November 2026: Case Rush V2 goes live. Now, at dawn, the owl lands on the village of Night Guest: I lead it. Next: your team?" src="assets/v7/path.webp" width="100%"></picture></p>
+
+- **2017 to 2019** · I founded Mini-RP, a Garry's Mod roleplay server, and led its staff. 10 to 20 players a day, 32 at peak.
+- **2020 to 2023** · I ran a FiveM roleplay server with about 30 players a day.
+- **For one year** · I was a casino croupier.
+- **Last two years** · I've been building with Claude every day.
+- **November 2026** · Case Rush V2 went live on Roblox.
+- **Now** · I lead the Night Guest team, volunteers from my Discord community.
+
+**What I work with:** C# and Unity, Java and Fabric, Luau and Roblox, Python, FastAPI, Ollama, MCP, Node.js, HTML, CSS and JavaScript.
+
+Night Guest, the mod, Minvris and the bots are in private repositories. On a call, I'll open the code and walk you through it. The pictures come from the real games and the real app. The films mix them with drawn parts: the cheater, the clerk, and the mod's village rebuilt in blocks. The Minvris, SWARM, MINO HUB and path films are drawn, and the screens inside them are real. The shredder is a story: no AI ever ate my folders.
+
+<p><picture><source media="(max-width: 767px)" srcset="assets/v7/dawn-m.webp"><img alt="Dawn over the same valley, in Night Guest: pink snow and rows of fir trees. Good morning. Tell me what you are making." src="assets/v7/dawn.webp" width="100%"></picture></p>
