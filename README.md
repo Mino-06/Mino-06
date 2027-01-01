@@ -1,8 +1,8 @@
 <p><picture><source media="(prefers-reduced-motion: reduce) and (max-width: 767px)" srcset="assets/v7/hero-m-still.webp"><source media="(prefers-reduced-motion: reduce)" srcset="assets/v7/hero-still.webp"><source media="(max-width: 767px)" srcset="assets/v7/hero-m.webp"><img alt="Mino. I make games and tools, with Claude. Self-taught, in France. Looking for a job in a game studio or in AI. Behind the text, footage from Night Guest: a white owl flies through a misty valley at night, towards a snowy village." src="assets/v7/hero.webp" width="100%"></picture></p>
 
-I'm Mino, 20. I've been the kid at the computer, looking for solutions, for as long as I can remember. Now I decide what to build, I set the bar and I check the result, and Claude writes a lot of the code with me. Most of this page was shot inside my own games.
+I'm Mino, 20. I've been the kid at the computer, looking for solutions, for as long as I can remember. When something gets in my way, I build the fix. I decide what to make, I set the bar and I check the result, and Claude writes a lot of the code with me. Most of this page was shot inside my own games.
 
-**I'm looking for a job in a game studio, or in AI product and engineering**, remote or hybrid in Europe. I speak French and English.
+**I'm looking for a job in a game studio, or in AI product and engineering**, remote or hybrid in Europe. I speak French and English. Write to me at [lounespro06@gmail.com](mailto:lounespro06@gmail.com).
 
 <p align="center"><img alt="" src="assets/v7/moon-1.svg" width="100%"></p>
 
@@ -10,7 +10,7 @@ I'm Mino, 20. I've been the kid at the computer, looking for solutions, for as l
 
 <p><a href="https://nightguest.net/fr/"><picture><source media="(prefers-reduced-motion: reduce) and (max-width: 767px)" srcset="assets/v7/night-guest-m-still.webp"><source media="(prefers-reduced-motion: reduce)" srcset="assets/v7/night-guest-still.webp"><source media="(max-width: 767px)" srcset="assets/v7/night-guest-m.webp"><img alt="Short film from the game. Title over a full moon: Night Guest, werewolf, played in first person. The guillotine at dusk: by day, you argue and vote. A tent lit from inside, in the forest: by night, some of you go out. Two hands on a barred door: the others hold the door. An owl above the village: the dead fly over it all." src="assets/v7/night-guest.webp" width="100%"></picture></a></p>
 
-I stream, and I wanted to play Werewolf with my viewers. Nothing I found felt right. And the game itself has holes: the wolves can't talk to each other, and the night is endless when you're a villager. So I'm making the version where nobody gets bored. Even the dead stay in, as animals. That's the idea I'm proudest of.
+I stream, and I wanted to play Werewolf with my viewers. Nothing I found felt right. And the classic game has holes: the wolves can't talk to each other, and the night is endless when you're a villager. So I'm making the version where nobody gets bored. Even the dead stay in, as animals. That's one of the ideas I'm proudest of.
 
 It's a PC game in Unity, with 28 roles and two game modes, and I lead the volunteer team that makes it. It's still in development, and so is [its website](https://nightguest.net/fr/) (in French).
 
@@ -58,11 +58,15 @@ Two private prototypes came along the way:
 
 **Minvris** is my own AI assistant. It listens, answers out loud and uses tools, all on the graphics card in my PC. Anything risky waits for my yes. 589 commits, from August to November 2026. Python, Ollama, MCP, and evals graded by code.
 
+<p><picture><source media="(max-width: 767px)" srcset="assets/v7/swarm-m.svg"><img alt="Animated diagram: two AIs want the same file. The first one takes it and the file is locked. The second one waits its turn, then writes." src="assets/v7/swarm.svg" width="100%"></picture></p>
+
+**SWARM** is a project I share with Ryan. Put several AIs on the same code and they overwrite each other. SWARM shows who is doing what, and a file taken by one AI is locked for the others.
+
 <p><a href="https://github.com/Mino-06/MentalCROUPIER"><picture><source media="(prefers-reduced-motion: reduce) and (max-width: 767px)" srcset="assets/v7/croupier-m-still.webp"><source media="(prefers-reduced-motion: reduce)" srcset="assets/v7/croupier-still.webp"><source media="(max-width: 767px)" srcset="assets/v7/croupier-m.webp"><img alt="CroupierMental, a mental-math trainer. I used to deal roulette, I built this to practise payouts. A recording of the app on a phone: it asks for payouts, the answers are typed in, and each one is marked correct." src="assets/v7/croupier.webp" width="100%"></picture></a></p>
 
-**CroupierMental** is one HTML file that works offline, with no dependencies. The app is in French and [the source is public](https://github.com/Mino-06/MentalCROUPIER).
+I was a casino croupier, and I needed one place to practise with nothing around to distract me. So I built **CroupierMental**. It's one HTML file that works offline, with no dependencies. The app is in French, and [the source is public](https://github.com/Mino-06/MentalCROUPIER).
 
-**MINO HUB** is the bot I built for my Discord community of more than 5,000 members: a welcome in two languages, moderation, raid protection and daily backups. It runs on Node.js. Case Rush has its own bot, in Python, to look after the game's servers from Discord.
+**MINO HUB** is the bot I built for my Discord community of more than 5,000 members: a welcome in two languages, moderation, raid protection and daily backups. It runs on Node.js. I set up game servers too, so I can play with my viewers. Case Rush has its own bot, in Python, to look after the game's servers from Discord.
 
 ## How I got here
 
@@ -75,7 +79,7 @@ Two private prototypes came along the way:
 
 **What I work with:** C# and Unity, Java and Fabric, Luau and Roblox, Python, FastAPI, Ollama, MCP, Node.js, HTML, CSS and JavaScript.
 
-Night Guest, the mod, Minvris and the bots are in private repositories. On a call, I'll open the code and walk you through it. The pictures come from the real games and the real app, except the diagrams and the Minvris scene.
+Night Guest, the mod, Minvris and the bots are in private repositories. On a call, I'll open the code and walk you through it. The pictures come from the real games and the real app, except the animated diagrams and the Minvris scene.
 
 <p align="center"><img alt="" src="assets/v7/moon-5.svg" width="100%"></p>
 
