@@ -16,7 +16,7 @@ It's a PC game in Unity, with 28 roles and two game modes, and I lead the volunt
 
 **Cheating.** Werewolf dies the moment someone can read the roles. So the host never sends a player what that player shouldn't know, and at night every packet has the same size and rhythm.
 
-<p><picture><source media="(prefers-reduced-motion: reduce) and (max-width: 767px)" srcset="assets/v7/wire-m-still.webp"><source media="(prefers-reduced-motion: reduce)" srcset="assets/v7/wire-still.webp"><source media="(max-width: 767px)" srcset="assets/v7/wire-m.webp"><img alt="Night Guest, the village seen from above at night. The host knows every role: sealed letters leave the fire together and fly to every house. Each house only gets what it may know: a wolf, the Seer, a villager. A cheater reads the network, and learns nothing." src="assets/v7/wire.webp" width="100%"></picture></p>
+<p><picture><source media="(prefers-reduced-motion: reduce) and (max-width: 767px)" srcset="assets/v7/anti-cheat-m-still.webp"><source media="(prefers-reduced-motion: reduce)" srcset="assets/v7/anti-cheat-still.webp"><source media="(max-width: 767px)" srcset="assets/v7/anti-cheat-m.webp"><img alt="A short film made from Night Guest. Role cards slam in: every role is a secret. A cheater breaks the door in, looks everywhere, picks the lock of a drawer. The cards fly out, turn over, and they are all empty. Nothing, nothing, nothing. You can't steal what was never sent." src="assets/v7/anti-cheat.webp" width="100%"></picture></p>
 
 **Speed.** The fir trees were choking the village square. We moved the forest to GPU-driven drawing, and stopped drawing what the houses hide.
 
