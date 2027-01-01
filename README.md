@@ -16,15 +16,15 @@ It's a PC game in Unity, with 28 roles and two game modes, and I lead the volunt
 
 **Cheating.** Werewolf dies the moment someone can read the roles. So the host never sends a player what that player shouldn't know, and at night every packet has the same size and rhythm.
 
-<p><picture><source media="(max-width: 767px)" srcset="assets/v7/wire-m.svg"><img alt="Animated diagram: a cheater reads the network, it says nothing. The host knows every role. It sends identical envelopes to three houses. The Seer gets what they have seen, the Wolf gets who the pack is, the Villager gets only their own card." src="assets/v7/wire.svg" width="100%"></picture></p>
+<p><picture><source media="(prefers-reduced-motion: reduce) and (max-width: 767px)" srcset="assets/v7/wire-m-still.webp"><source media="(prefers-reduced-motion: reduce)" srcset="assets/v7/wire-still.webp"><source media="(max-width: 767px)" srcset="assets/v7/wire-m.webp"><img alt="Night Guest, the village seen from above at night. The host knows every role: sealed letters leave the fire together and fly to every house. Each house only gets what it may know: a wolf, the Seer, a villager. A cheater reads the network, and learns nothing." src="assets/v7/wire.webp" width="100%"></picture></p>
 
 **Speed.** The fir trees were choking the village square. We moved the forest to GPU-driven drawing, and stopped drawing what the houses hide.
 
-<p><picture><source media="(max-width: 767px)" srcset="assets/v7/forest-m.svg"><img alt="Animated chart where one tree stands for 100 draw calls. The village square at night, on low settings, goes from 14,927 draw calls to 4,882, and two thirds of the forest fades away." src="assets/v7/forest.svg" width="100%"></picture></p>
+<p><picture><source media="(prefers-reduced-motion: reduce) and (max-width: 767px)" srcset="assets/v7/forest-m-still.webp"><source media="(prefers-reduced-motion: reduce)" srcset="assets/v7/forest-still.webp"><source media="(max-width: 767px)" srcset="assets/v7/forest-m.webp"><img alt="Night Guest, the forest under the moon, with a light for every hundred draw calls. Two thirds of the lights go out while the forest stays the same: from 14,927 draw calls to 4,882, for the village square at night on low settings. Same forest, a third of the work." src="assets/v7/forest.webp" width="100%"></picture></p>
 
 **Trust.** The rules first lived in my Minecraft mod, in Java. We made the Java version and the C# port play the same games, and compared every result.
 
-<p><picture><source media="(max-width: 767px)" srcset="assets/v7/engine-m.svg"><img alt="Animated chart: three thousand games played by the Java rules and by the C# port, one dot per game, zero differences." src="assets/v7/engine.svg" width="100%"></picture></p>
+<p><picture><source media="(prefers-reduced-motion: reduce) and (max-width: 767px)" srcset="assets/v7/engine-m-still.webp"><source media="(prefers-reduced-motion: reduce)" srcset="assets/v7/engine-still.webp"><source media="(max-width: 767px)" srcset="assets/v7/engine-m.webp"><img alt="Night Guest, the sky above the village, where one star is one game. The Java rules play three thousand games, in orange stars. The C# rules play the same ones, in blue. The two skies turn and line up exactly. Three thousand games, not one difference." src="assets/v7/engine.webp" width="100%"></picture></p>
 
 **Looks.** We rebuild things until they're right. Same path, same forest, one pass later:
 
@@ -81,7 +81,7 @@ I was a casino croupier, and I needed one place to practise with nothing around 
 
 **What I work with:** C# and Unity, Java and Fabric, Luau and Roblox, Python, FastAPI, Ollama, MCP, Node.js, HTML, CSS and JavaScript.
 
-Night Guest, the mod, Minvris and the bots are in private repositories. On a call, I'll open the code and walk you through it. The pictures come from the real games and the real app, except the animated diagrams and the Minvris scene.
+Night Guest, the mod, Minvris and the bots are in private repositories. On a call, I'll open the code and walk you through it. The pictures come from the real games and the real app. I added the letters, the lights and the stars to the Night Guest ones. The Minvris and SWARM scenes are drawn.
 
 <p align="center"><img alt="" src="assets/v7/moon-5.svg" width="100%"></p>
 
