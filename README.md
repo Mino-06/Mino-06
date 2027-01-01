@@ -4,9 +4,7 @@ I'm Mino, 20. I've been the kid at the computer, looking for solutions, for as l
 
 **I'm looking for a job in a game studio, or in AI product and engineering**, remote or hybrid in Europe. I speak French and English. Write to me at [lounespro06@gmail.com](mailto:lounespro06@gmail.com).
 
-<p align="center"><img alt="" src="assets/v7/moon-1.svg" width="100%"></p>
-
-## Night Guest
+<h3><picture><source media="(prefers-reduced-motion: reduce) and (max-width: 767px)" srcset="assets/v7/title-night-guest-m-still.webp"><source media="(prefers-reduced-motion: reduce)" srcset="assets/v7/title-night-guest-still.webp"><source media="(max-width: 767px)" srcset="assets/v7/title-night-guest-m.webp"><img alt="Night Guest" src="assets/v7/title-night-guest.webp" width="100%"></picture></h3>
 
 <p><a href="https://nightguest.net/fr/"><picture><source media="(prefers-reduced-motion: reduce) and (max-width: 767px)" srcset="assets/v7/night-guest-m-still.webp"><source media="(prefers-reduced-motion: reduce)" srcset="assets/v7/night-guest-still.webp"><source media="(max-width: 767px)" srcset="assets/v7/night-guest-m.webp"><img alt="Short film from the game. Title over a full moon: Night Guest, werewolf, played in first person. The guillotine at dusk: by day, you argue and vote. A tent lit from inside, in the forest: by night, some of you go out. Two hands on a barred door: the others hold the door. An owl above the village: the dead fly over it all." src="assets/v7/night-guest.webp" width="100%"></picture></a></p>
 
@@ -14,33 +12,33 @@ I stream, and I wanted to play Werewolf with my viewers. Nothing I found felt ri
 
 It's a PC game in Unity, with 28 roles and two game modes, and I lead the volunteer team that makes it. It's still in development, and so is [its website](https://nightguest.net/fr/) (in French).
 
-**Cheating.** Werewolf dies the moment someone can read the roles. So the host never sends a player what that player shouldn't know, and at night every packet has the same size and rhythm.
+With thanks to Skynox, who helps with the code of the missions, to Nyropsa, who lent a hand at the start (reworked since), and to Obscene, for an idea for the soundtrack.
+
+**How do you move a game to a new engine without breaking its rules?** Some bugs are too small to notice by playing. Here, the Hunter's death was announced a moment before the game remembered he could still shoot. So the Java version and the C# port play the same games from the same seeds, and every line has to match. The comparison found it in 107 games out of 500. After the fix: 3,000 games, 2,866,268 lines, no difference.
+
+<p><picture><source media="(prefers-reduced-motion: reduce) and (max-width: 767px)" srcset="assets/v7/engine-m-still.webp"><source media="(prefers-reduced-motion: reduce)" srcset="assets/v7/engine-still.webp"><source media="(max-width: 767px)" srcset="assets/v7/engine-m.webp"><img alt="A short film. On the left, a Minecraft village; on the right, the village of Night Guest. Same rules, rewritten: what did we break? Both play the same game, and each event is compared on a strip of paper. Then the Hunter dies. The mod says he will shoot. Ours forgot to say it. 500 games, played twice: 107 disagreed, always about the Hunter. Two lines were in the wrong order. Fixed, and played again: 3,000 games, 2,866,268 lines compared, 0 differences. Two engines: the block village on the left, Night Guest on the right. One game: the two halves snap together around the same fire." src="assets/v7/engine.webp" width="100%"></picture></p>
+
+**Hiding the roles isn't enough. Silence talks too.** The host never sends a player what that player shouldn't know. But a packet that arrives at the wrong moment can still tell you that someone just acted. So all night long, every player gets 540 bytes every 40 milliseconds, whether the village sleeps or six wolves are talking. A test replays the first night with the others' roles reshuffled, and checks that a villager gets the same bytes at the same times.
 
 <p><picture><source media="(prefers-reduced-motion: reduce) and (max-width: 767px)" srcset="assets/v7/anti-cheat-m-still.webp"><source media="(prefers-reduced-motion: reduce)" srcset="assets/v7/anti-cheat-still.webp"><source media="(max-width: 767px)" srcset="assets/v7/anti-cheat-m.webp"><img alt="A short film set in the village of Night Guest, at night. Eight players get eight secret roles, and one of them is the werewolf. An unprotected game sends every card to your computer, face down. A cheater shines a torch on them, finds the werewolf, game over. Night Guest sends you one card, yours; the others never leave the host. The cheater looks again: nothing. Side by side: every role to steal, nothing to steal. You can't steal what was never sent." src="assets/v7/anti-cheat.webp" width="100%"></picture></p>
 
-**Speed.** The fir trees were choking the village square. We moved the forest to GPU-driven drawing, and stopped drawing what the houses hide.
+**Measure first, then pick the smallest fix.** We could have rewritten how the forest is built. Unity already had the tools, so we switched them on, then turned them off and on again in the middle of the same game, to measure the forest alone. About three times fewer orders, same picture.
 
 <p><picture><source media="(prefers-reduced-motion: reduce) and (max-width: 767px)" srcset="assets/v7/forest-m-still.webp"><source media="(prefers-reduced-motion: reduce)" srcset="assets/v7/forest-still.webp"><source media="(max-width: 767px)" srcset="assets/v7/forest-m.webp"><img alt="A short film set in the snowy forest of Night Guest: 6,900 fir trees. To draw it, your processor gives orders: one per tree, another for its shadow. A small clerk labelled Processor hands out paper orders, and real trees from the game pop up one by one, until 14,927 orders for a single picture bury the desk. So we wrote a better order. One stamp, and the whole forest stands up. Identical trees: one order. Trees hidden by a house: no order at all. For the village square at night on low settings, 14,927 orders become 4,882. Same forest, a third of the orders." src="assets/v7/forest.webp" width="100%"></picture></p>
-
-**Trust.** The rules first lived in my Minecraft mod, in Java. We made the Java version and the C# port play the same games, and compared every result.
-
-<p><picture><source media="(prefers-reduced-motion: reduce) and (max-width: 767px)" srcset="assets/v7/engine-m-still.webp"><source media="(prefers-reduced-motion: reduce)" srcset="assets/v7/engine-still.webp"><source media="(max-width: 767px)" srcset="assets/v7/engine-m.webp"><img alt="A short film. The same rules, written twice: in Java for the Minecraft mod, in C# for Night Guest. One mistake, and the wrong side wins. Both play the same 500 games, and each game punches a hole in a sheet of paper. Laid over each other, light gets through when they agree. 107 did not match. It was the Hunter: two lines in the wrong order. Fixed. Then 3,000 games, 2,866,268 lines of play compared one by one, and not one difference. The light draws the moon over Night Guest. Two versions, one game." src="assets/v7/engine.webp" width="100%"></picture></p>
 
 **Looks.** We rebuild things until they're right. Same path, same forest, one pass later:
 
 <p><picture><source media="(max-width: 767px)" srcset="assets/v7/before-after-m.webp"><img alt="Two captures of the same forest path. Before: bright green, fan-shaped fir branches. After: dark trunks, and branches weighed down by snow." src="assets/v7/before-after.webp" width="100%"></picture></p>
 
-<p align="center"><img alt="" src="assets/v7/moon-2.svg" width="100%"></p>
+<h3><picture><source media="(prefers-reduced-motion: reduce) and (max-width: 767px)" srcset="assets/v7/title-mod-m-still.webp"><source media="(prefers-reduced-motion: reduce)" srcset="assets/v7/title-mod-still.webp"><source media="(max-width: 767px)" srcset="assets/v7/title-mod-m.webp"><img alt="Loup-Garou Ultimate, my Minecraft mod" src="assets/v7/title-mod.webp" width="100%"></picture></h3>
 
-## Loup-Garou Ultimate
+<p><picture><source media="(prefers-reduced-motion: reduce) and (max-width: 767px)" srcset="assets/v7/mod-m-still.webp"><source media="(prefers-reduced-motion: reduce)" srcset="assets/v7/mod-still.webp"><source media="(max-width: 767px)" srcset="assets/v7/mod-m.webp"><img alt="A short film in a Minecraft village built of blocks. Night falls, and you, the player in yellow, close your eyes. With one voice chat, you hear the wolves choose their victim: game over, on night one. So I built a mod that sorts the voices. Who may hear this wolf? It asks for each player, and only the other wolf gets a yes. Same night, and you hear nothing. Then the wolf eats you. The dead hear everyone. In the morning the wolf lies, you shout it is him, and the living never hear the dead." src="assets/v7/mod.webp" width="100%"></picture></p>
 
-<p><picture><source media="(max-width: 767px)" srcset="assets/v7/mod-m.webp"><img alt="Loup-Garou Ultimate, a Minecraft mod with no game master needed. Three captures. Day: everyone hears everyone. Night: only the wolves hear each other. Dead: they hear the living, only the dead hear them." src="assets/v7/mod.webp" width="100%"></picture></p>
+**In a game of secrets, the voice chat is the biggest leak.** The mod decides, moment by moment, who may hear who. The hard part is the in-between: a Hunter who has just died still has to shoot, and for a moment he could hear the dead, who know everything. That hole was real. It is closed.
 
-Night Guest started here, as a Minecraft mod for my community. It runs the whole game by itself, voices included. People loved it, and I kept hitting the limits of Minecraft, so I took the leap and started a real game. Java, Fabric 1.21.1, 410 classes.
+Night Guest started here, as a mod for my community. It runs the whole game by itself. People loved it, and I kept hitting the limits of Minecraft, so I took the leap and started a real game. Java, Fabric 1.21.1, 410 classes.
 
-<p align="center"><img alt="" src="assets/v7/moon-3.svg" width="100%"></p>
-
-## Case Rush
+<h3><picture><source media="(prefers-reduced-motion: reduce) and (max-width: 767px)" srcset="assets/v7/title-case-rush-m-still.webp"><source media="(prefers-reduced-motion: reduce)" srcset="assets/v7/title-case-rush-still.webp"><source media="(max-width: 767px)" srcset="assets/v7/title-case-rush-m.webp"><img alt="Case Rush, my game on Roblox" src="assets/v7/title-case-rush.webp" width="100%"></picture></h3>
 
 <p><a href="https://www.roblox.com/games/112870123805385/Case-Rush-Open-Cases-Unbox-Knives"><picture><source media="(prefers-reduced-motion: reduce) and (max-width: 767px)" srcset="assets/v7/case-rush-m-still.webp"><source media="(prefers-reduced-motion: reduce)" srcset="assets/v7/case-rush-still.webp"><source media="(max-width: 767px)" srcset="assets/v7/case-rush-m.webp"><img alt="Case Rush, my game on Roblox. Live, in seven languages. A street of the game turns from day to night. Three smaller captures show a golden chicken, the rooftops and a hidden treasure." src="assets/v7/case-rush.webp" width="100%"></picture></a></p>
 
@@ -50,27 +48,29 @@ Two private prototypes came along the way:
 
 <p><picture><source media="(max-width: 767px)" srcset="assets/v7/prototypes-m.webp"><img alt="Two Roblox prototypes. Holiday Protest: your crowd follows you through Paris, up to 300 on screen. Strike Tycoon: twelve food stands, and a strike to feed." src="assets/v7/prototypes.webp" width="100%"></picture></p>
 
-<p align="center"><img alt="" src="assets/v7/moon-4.svg" width="100%"></p>
+<h3><picture><source media="(prefers-reduced-motion: reduce) and (max-width: 767px)" srcset="assets/v7/title-tools-m-still.webp"><source media="(prefers-reduced-motion: reduce)" srcset="assets/v7/title-tools-still.webp"><source media="(max-width: 767px)" srcset="assets/v7/title-tools-m.webp"><img alt="Tools I needed" src="assets/v7/title-tools.webp" width="100%"></picture></h3>
 
-## Tools
+<p><picture><source media="(prefers-reduced-motion: reduce) and (max-width: 767px)" srcset="assets/v7/minvris-m-still.webp"><source media="(prefers-reduced-motion: reduce)" srcset="assets/v7/minvris-still.webp"><source media="(max-width: 767px)" srcset="assets/v7/minvris-m.webp"><img alt="A short film on a wooden desk. You ask an AI to tidy your desk: 24 folders go through the shredder, and it says All done! The work was in there. Everything rewinds. So mine asks before it acts: an orange sphere sends its orders through a gate. Read notes: it just does it. Edit a file: it waits for my yes, on a real screen of the app. Delete 24 folders: three minutes without an answer means no. Open passwords: never. It thinks on my own graphics card. Minvris, the assistant that asks first." src="assets/v7/minvris.webp" width="100%"></picture></p>
 
-<p><picture><source media="(max-width: 767px)" srcset="assets/v7/minvris-m.svg"><img alt="Animated illustration of Minvris. I say: fix the failing test. Minvris reads the test file, then asks: may I edit this file? I press Allow once." src="assets/v7/minvris.svg" width="100%"></picture></p>
+**An AI that can act will one day say “done” when it isn't.** So Minvris, my own assistant, doesn't get the last word. Anything risky waits for my yes, silence counts as a no, and when it claims it changed a file, the code checks the file on the disk. It listens, answers out loud and uses tools, all on the graphics card in my PC. 589 commits, from August to November 2026. Python, Ollama, MCP, and evals graded by code.
 
-**Minvris** is my own AI assistant. It listens, answers out loud and uses tools, all on the graphics card in my PC. Anything risky waits for my yes. 589 commits, from August to November 2026. Python, Ollama, MCP, and evals graded by code.
+<p><picture><source media="(prefers-reduced-motion: reduce) and (max-width: 767px)" srcset="assets/v7/swarm-m-still.webp"><source media="(prefers-reduced-motion: reduce)" srcset="assets/v7/swarm-still.webp"><source media="(max-width: 767px)" srcset="assets/v7/swarm-m.webp"><img alt="A short film made of letters. An AI, a green text cursor with eyes, writes a page fast. A second one, purple, writes in the same file: they erase each other until nothing is readable, and both say Done! So in SWARM: one file, one AI. The first takes the file, the second is refused and works somewhere else. If an AI crashes with a file in hand, 15 silent minutes free it. Then six AIs fill six files at once, and everyone sees who does what. SWARM, by Ryan and me. Many AIs, one project." src="assets/v7/swarm.webp" width="100%"></picture></p>
 
-<p><picture><source media="(max-width: 767px)" srcset="assets/v7/swarm-m.svg"><img alt="Animated diagram: two AIs want the same file. The first one takes it and the file is locked. The second one waits its turn, then writes." src="assets/v7/swarm.svg" width="100%"></picture></p>
-
-**SWARM** is a project I share with Ryan. Put several AIs on the same code and they overwrite each other. SWARM shows who is doing what, and a file taken by one AI is locked for the others.
+**Locking a file is easy. The real question is who unlocks it when the AI that holds it crashes.** In **SWARM**, a file belongs to one AI at a time, and 15 minutes of silence give it back. Everyone sees who is doing what, people and AIs alike. Ryan carries most of this project, and we work on it together.
 
 <p><a href="https://github.com/Mino-06/MentalCROUPIER"><picture><source media="(prefers-reduced-motion: reduce) and (max-width: 767px)" srcset="assets/v7/croupier-m-still.webp"><source media="(prefers-reduced-motion: reduce)" srcset="assets/v7/croupier-still.webp"><source media="(max-width: 767px)" srcset="assets/v7/croupier-m.webp"><img alt="CroupierMental, a mental-math trainer. I used to deal roulette, I built this to practise payouts. A recording of the app on a phone: it asks for payouts, the answers are typed in, and each one is marked correct." src="assets/v7/croupier.webp" width="100%"></picture></a></p>
 
 I was a casino croupier, and I needed one place to practise with nothing around to distract me. So I built **CroupierMental**. It's one HTML file that works offline, with no dependencies. The app is in French, and [the source is public](https://github.com/Mino-06/MentalCROUPIER).
 
+<p><picture><source media="(prefers-reduced-motion: reduce) and (max-width: 767px)" srcset="assets/v7/mino-hub-m-still.webp"><source media="(prefers-reduced-motion: reduce)" srcset="assets/v7/mino-hub-still.webp"><source media="(max-width: 767px)" srcset="assets/v7/mino-hub-m.webp"><img alt="A short film. A small blue robot keeps the door of a snowy house called MINO HUB. More than 5,000 people, one door: everyone gets a welcome, in French or in English. A raid? The door shuts. And every day, a copy of everything. MINO HUB, my Discord bot." src="assets/v7/mino-hub.webp" width="100%"></picture></p>
+
 **MINO HUB** is the bot I built for my Discord community of more than 5,000 members: a welcome in two languages, moderation, raid protection and daily backups. It runs on Node.js. Case Rush has its own bot, in Python, to look after the game's servers from Discord.
 
 **MINO Control** came from wanting to play with my viewers. I host my own Minecraft and Garry's Mod servers, and this is the panel I made to start them in one click and keep an eye on the whole machine. Node.js, SQLite, Linux.
 
-## How I got here
+<h3><picture><source media="(prefers-reduced-motion: reduce) and (max-width: 767px)" srcset="assets/v7/title-path-m-still.webp"><source media="(prefers-reduced-motion: reduce)" srcset="assets/v7/title-path-still.webp"><source media="(max-width: 767px)" srcset="assets/v7/title-path-m.webp"><img alt="How I got here" src="assets/v7/title-path.webp" width="100%"></picture></h3>
+
+<p><picture><source media="(prefers-reduced-motion: reduce) and (max-width: 767px)" srcset="assets/v7/path-m-still.webp"><source media="(prefers-reduced-motion: reduce)" srcset="assets/v7/path-still.webp"><source media="(max-width: 767px)" srcset="assets/v7/path-m.webp"><img alt="A white paper owl flies over a winter night, from one year to the next. 2017 to 2019: I open my first server, Mini-RP, and twenty windows light up. 2020 to 2023: a bigger one, on FiveM, and thirty windows. One year: casino croupier, in front of a roulette wheel. The last two years: I build with Claude, every single day. November 2026: Case Rush V2 goes live. Now, at dawn, the owl lands on the village of Night Guest: I lead it. Next: your team?" src="assets/v7/path.webp" width="100%"></picture></p>
 
 - **2017 to 2019** · I founded Mini-RP, a Garry's Mod roleplay server, and led its staff. 10 to 20 players a day, 32 at peak.
 - **2020 to 2023** · I ran a FiveM roleplay server with about 30 players a day.
@@ -81,8 +81,6 @@ I was a casino croupier, and I needed one place to practise with nothing around 
 
 **What I work with:** C# and Unity, Java and Fabric, Luau and Roblox, Python, FastAPI, Ollama, MCP, Node.js, HTML, CSS and JavaScript.
 
-Night Guest, the mod, Minvris and the bots are in private repositories. On a call, I'll open the code and walk you through it. The pictures come from the real games and the real app. I added the letters, the lights and the stars to the Night Guest ones. The Minvris and SWARM scenes are drawn.
-
-<p align="center"><img alt="" src="assets/v7/moon-5.svg" width="100%"></p>
+Night Guest, the mod, Minvris and the bots are in private repositories. On a call, I'll open the code and walk you through it. The pictures come from the real games and the real app. The films mix them with drawn parts: the cheater, the clerk, and the mod's village rebuilt in blocks. The Minvris, SWARM, MINO HUB and path films are drawn, and the screens inside them are real. The shredder is a story: no AI ever ate my folders.
 
 <p><picture><source media="(max-width: 767px)" srcset="assets/v7/dawn-m.webp"><img alt="Dawn over the same valley, in Night Guest: pink snow and rows of fir trees. Good morning. Tell me what you are making." src="assets/v7/dawn.webp" width="100%"></picture></p>
