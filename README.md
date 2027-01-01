@@ -1,55 +1,82 @@
-<img alt="Mino. Self-taught. I make games and tools with Claude. Remote or hybrid, Europe; French and English. Behind the text, a capture from Night Guest: a moonlit valley of fir trees under snowy mountains, with mist rising." src="assets/v6/hero.webp" width="100%">
+<p><picture><source media="(prefers-reduced-motion: reduce) and (max-width: 767px)" srcset="assets/v7/hero-m-still.webp"><source media="(prefers-reduced-motion: reduce)" srcset="assets/v7/hero-still.webp"><source media="(max-width: 767px)" srcset="assets/v7/hero-m.webp"><img alt="Mino. I make games and tools, with Claude. Self-taught, in France. Looking for a job in a game studio or in AI. Behind the text, footage from Night Guest: a white owl flies through a misty valley at night, towards a snowy village." src="assets/v7/hero.webp" width="100%"></picture></p>
 
-I'm Mino, 20, in France. I'm making Night Guest, a werewolf horror game in Unity, and I've made a Minecraft mod, Roblox games and a voice assistant that runs on my own graphics card. I decide what to build, set the bar and check the result; Claude writes a lot of the code with me.
+I'm Mino, 20. I've been the kid at the computer, looking for solutions, for as long as I can remember. Now I decide what to build, I set the bar and I check the result, and Claude writes a lot of the code with me. Most of this page was shot inside my own games.
 
-**Looking for a job in a game studio, or in AI product and engineering**, remote or hybrid in Europe. French and English. Reach me at [lounespro06@gmail.com](mailto:lounespro06@gmail.com).
+**I'm looking for a job in a game studio, or in AI product and engineering**, remote or hybrid in Europe. I speak French and English.
 
-### Night Guest
+<p align="center"><img alt="" src="assets/v7/moon-1.svg" width="100%"></p>
 
-<a href="https://nightguest.net/fr/"><img alt="01, Unity game, in development: Night Guest. First-person werewolf horror, with friends and a microphone. Capture from the game: a full moon behind the fir trees, a crow sitting on top of the guillotine." src="assets/v6/night-guest.webp" width="100%"></a>
+## Night Guest
 
-By day, you argue and vote. By night, you go out, hide, or hold your door shut. I lead the volunteer team making it: I set the written bar, Claude reviews every pull request against it, and the decisions stay mine.
+<p><a href="https://nightguest.net/fr/"><picture><source media="(prefers-reduced-motion: reduce) and (max-width: 767px)" srcset="assets/v7/night-guest-m-still.webp"><source media="(prefers-reduced-motion: reduce)" srcset="assets/v7/night-guest-still.webp"><source media="(max-width: 767px)" srcset="assets/v7/night-guest-m.webp"><img alt="Short film from the game. Title over a full moon: Night Guest, werewolf, played in first person. The guillotine at dusk: by day, you argue and vote. A tent lit from inside, in the forest: by night, some of you go out. Two hands on a barred door: the others hold the door. An owl above the village: the dead fly over it all." src="assets/v7/night-guest.webp" width="100%"></picture></a></p>
 
-- **28 roles, two game modes.** Unity and C#, on PC.
-- **Cheating by reading the network gives nothing away.** The host sends each player only what they are allowed to know. At night, packets keep a fixed size and rhythm, so traffic doesn't reveal a role.
-- **The rules engine was ported from Java to C#**, then compared with the original over 3,000 games: no differences.
-- **The night square on low settings went from 14,927 to 4,882 draw calls.**
+I stream, and I wanted to play Werewolf with my viewers. Nothing I found felt right. And the game itself has holes: the wolves can't talk to each other, and the night is endless when you're a villager. So I'm making the version where nobody gets bored. Even the dead stay in, as animals. That's the idea I'm proudest of.
 
-<img alt="Two captures from Night Guest. Left: the guillotine on the village square at dusk. Right: the Seer's tent, lit from inside, in the snowy forest at night." src="assets/v6/night-guest-places.webp" width="100%">
+It's a PC game in Unity, with 28 roles and two game modes, and I lead the volunteer team that makes it. It's still in development, and so is [its website](https://nightguest.net/fr/) (in French).
 
-We rebuild things until they look right. This is the same forest path, before and after we remade the trees:
+**Cheating.** Werewolf dies the moment someone can read the roles. So the host never sends a player what that player shouldn't know, and at night every packet has the same size and rhythm.
 
-<img alt="Two captures of the same forest path in Night Guest. Before: bright green, fan-shaped fir branches. After: dark trunks, and branches weighed down by snow." src="assets/v6/night-guest-forest.webp" width="100%">
+<p><picture><source media="(max-width: 767px)" srcset="assets/v7/wire-m.svg"><img alt="Animated diagram: a cheater reads the network, it says nothing. The host knows every role. It sends identical envelopes to three houses. The Seer gets what they have seen, the Wolf gets who the pack is, the Villager gets only their own card." src="assets/v7/wire.svg" width="100%"></picture></p>
 
-**[See the game's website](https://nightguest.net/fr/)** (in French)
+**Speed.** The fir trees were choking the village square. We moved the forest to GPU-driven drawing, and stopped drawing what the houses hide.
 
-### More work
+<p><picture><source media="(max-width: 767px)" srcset="assets/v7/forest-m.svg"><img alt="Animated chart where one tree stands for 100 draw calls. The village square at night, on low settings, goes from 14,927 draw calls to 4,882, and two thirds of the forest fades away." src="assets/v7/forest.svg" width="100%"></picture></p>
 
-<p align="center">
-  <img src="assets/v6/card-mod.webp" width="400" alt="02, Minecraft mod for my community: Loup-Garou Ultimate. Werewolf in Minecraft with no game master. The mod decides who hears whom: by day everyone, at night only the wolves. The dead still hear the living, but only the dead hear them. The capture shows players gathered around the guillotine on the village square. Java, Fabric 1.21.1, 410 classes, version 2.2.8.">
-  <img src="assets/v6/card-roblox.webp" width="400" alt="03, Roblox games, published in 2026. Holiday Protest Simulator: recruit a crowd that follows you through Paris, up to 300 characters on screen. Strike Tycoon: twelve food stands to build, and a server-wide event every 15 minutes. Two captures: a crowd marching down a Paris street behind a sign that says Fries at the canteen, and two floors of food stands. Luau, multiplayer.">
-</p>
-<p align="center">
-  <img src="assets/v6/card-minvris.webp" width="400" alt="04, local AI agent on my own GPU: Minvris. My own AI assistant. It listens, talks back and uses tools, all on one RTX 3090 on my desk. Risky actions wait for my approval. 589 commits, August to November 2026. The illustration shows my room on a floating island: the PC tower and the glowing voice orb. I say: Fix the failing test. Minvris answers with an Approval needed card, with Allow once and Deny buttons. Python, Ollama, MCP, evals graded by code.">
-  <a href="https://github.com/Mino-06/MentalCROUPIER"><img src="assets/v6/card-croupier.webp" width="400" alt="05, mental-math trainer, public: CroupierMental. I built it when I was a croupier, to practise payouts. When I redesigned it, I checked it against the original on 420,000 generated questions: same answers every time. The screenshot shows the app on a phone: 5 times 11, answered 55. One offline HTML file, no dependencies."></a>
-</p>
+**Trust.** The rules first lived in my Minecraft mod, in Java. We made the Java version and the C# port play the same games, and compared every result.
 
-The pictures are real captures, except the Minvris one, which is an illustration. Night Guest, the mod and Minvris are in private repositories; CroupierMental's source is public. On a call I'll open the private code and walk you through it.
+<p><picture><source media="(max-width: 767px)" srcset="assets/v7/engine-m.svg"><img alt="Animated chart: three thousand games played by the Java rules and by the C# port, one dot per game, zero differences." src="assets/v7/engine.svg" width="100%"></picture></p>
 
-### The path
+**Looks.** We rebuild things until they're right. Same path, same forest, one pass later:
 
-- **2017–2019** · Founded Mini-RP, a Garry's Mod roleplay server: 10 to 20 players a day, 32 at peak. I configured the scripts and led the staff.
-- **2020–2023** · Ran a FiveM server for GTA V roleplay, about 30 players a day.
-- **One year** · Casino croupier. I built CroupierMental to drill the payouts.
-- **Last two years** · Building with Claude every day: Loup-Garou Ultimate, CroupierMental's redesign, Night Guest.
-- **Aug–Nov 2026** · Minvris, 589 commits.
-- **October 2026** · Published Holiday Protest Simulator and Strike Tycoon: Paris Food Stands on Roblox.
-- **Now** · Leading the Night Guest team, volunteers from my Discord community.
+<p><picture><source media="(max-width: 767px)" srcset="assets/v7/before-after-m.webp"><img alt="Two captures of the same forest path. Before: bright green, fan-shaped fir branches. After: dark trunks, and branches weighed down by snow." src="assets/v7/before-after.webp" width="100%"></picture></p>
 
-### Tools
+<p align="center"><img alt="" src="assets/v7/moon-2.svg" width="100%"></p>
 
-**Games and mods:** C# (Unity, .NET 8), Java (Fabric), Luau (Roblox)<br>
-**AI and backend:** Python, FastAPI, Ollama, faster-whisper, Piper, ChromaDB, MCP, evals in CI<br>
-**Web:** HTML, CSS, JavaScript
+## Loup-Garou Ultimate
 
-[lounespro06@gmail.com](mailto:lounespro06@gmail.com) · [nightguest.net](https://nightguest.net/fr/)
+<p><picture><source media="(max-width: 767px)" srcset="assets/v7/mod-m.webp"><img alt="Loup-Garou Ultimate, a Minecraft mod with no game master needed. Three captures. Day: everyone hears everyone. Night: only the wolves hear each other. Dead: they hear the living, only the dead hear them." src="assets/v7/mod.webp" width="100%"></picture></p>
+
+Night Guest started here, as a Minecraft mod for my community. It runs the whole game by itself, voices included. People loved it, and I kept hitting the limits of Minecraft, so I took the leap and started a real game. Java, Fabric 1.21.1, 410 classes.
+
+<p align="center"><img alt="" src="assets/v7/moon-3.svg" width="100%"></p>
+
+## Case Rush
+
+<p><a href="https://www.roblox.com/games/112870123805385/Case-Rush-Open-Cases-Unbox-Knives"><picture><source media="(prefers-reduced-motion: reduce) and (max-width: 767px)" srcset="assets/v7/case-rush-m-still.webp"><source media="(prefers-reduced-motion: reduce)" srcset="assets/v7/case-rush-still.webp"><source media="(max-width: 767px)" srcset="assets/v7/case-rush-m.webp"><img alt="Case Rush, my game on Roblox. Live, in seven languages. A street of the game turns from day to night. Three smaller captures show a golden chicken, the rooftops and a hidden treasure." src="assets/v7/case-rush.webp" width="100%"></picture></a></p>
+
+A collecting game where you open cases, fill albums and explore a desert city. Credits are free and fictional. The server makes every draw, and the player's screen only plays the animation. More than 2,300 automated tests check the rules. **[Play it on Roblox](https://www.roblox.com/games/112870123805385/Case-Rush-Open-Cases-Unbox-Knives)**
+
+Two private prototypes came along the way:
+
+<p><picture><source media="(max-width: 767px)" srcset="assets/v7/prototypes-m.webp"><img alt="Two Roblox prototypes. Holiday Protest: your crowd follows you through Paris, up to 300 on screen. Strike Tycoon: twelve food stands, and a strike to feed." src="assets/v7/prototypes.webp" width="100%"></picture></p>
+
+<p align="center"><img alt="" src="assets/v7/moon-4.svg" width="100%"></p>
+
+## Tools
+
+<p><picture><source media="(max-width: 767px)" srcset="assets/v7/minvris-m.svg"><img alt="Animated illustration of Minvris. I say: fix the failing test. Minvris reads the test file, then asks: may I edit this file? I press Allow once." src="assets/v7/minvris.svg" width="100%"></picture></p>
+
+**Minvris** is my own AI assistant. It listens, answers out loud and uses tools, all on the graphics card in my PC. Anything risky waits for my yes. 589 commits, from August to November 2026. Python, Ollama, MCP, and evals graded by code.
+
+<p><a href="https://github.com/Mino-06/MentalCROUPIER"><picture><source media="(prefers-reduced-motion: reduce) and (max-width: 767px)" srcset="assets/v7/croupier-m-still.webp"><source media="(prefers-reduced-motion: reduce)" srcset="assets/v7/croupier-still.webp"><source media="(max-width: 767px)" srcset="assets/v7/croupier-m.webp"><img alt="CroupierMental, a mental-math trainer. I used to deal roulette, I built this to practise payouts. A recording of the app on a phone: it asks for payouts, the answers are typed in, and each one is marked correct." src="assets/v7/croupier.webp" width="100%"></picture></a></p>
+
+**CroupierMental** is one HTML file that works offline, with no dependencies. The app is in French and [the source is public](https://github.com/Mino-06/MentalCROUPIER).
+
+**MINO HUB** is the bot I built for my Discord community of more than 5,000 members: a welcome in two languages, moderation, raid protection and daily backups. It runs on Node.js. Case Rush has its own bot, in Python, to look after the game's servers from Discord.
+
+## How I got here
+
+- **2017 to 2019** · I founded Mini-RP, a Garry's Mod roleplay server, and led its staff. 10 to 20 players a day, 32 at peak.
+- **2020 to 2023** · I ran a FiveM roleplay server with about 30 players a day.
+- **For one year** · I was a casino croupier.
+- **Last two years** · I've been building with Claude every day.
+- **November 2026** · Case Rush V2 went live on Roblox.
+- **Now** · I lead the Night Guest team, volunteers from my Discord community.
+
+**What I work with:** C# and Unity, Java and Fabric, Luau and Roblox, Python, FastAPI, Ollama, MCP, Node.js, HTML, CSS and JavaScript.
+
+Night Guest, the mod, Minvris and the bots are in private repositories. On a call, I'll open the code and walk you through it. The pictures come from the real games and the real app, except the diagrams and the Minvris scene.
+
+<p align="center"><img alt="" src="assets/v7/moon-5.svg" width="100%"></p>
+
+<p><picture><source media="(max-width: 767px)" srcset="assets/v7/dawn-m.webp"><img alt="Dawn over the same valley, in Night Guest: pink snow and rows of fir trees. Good morning. Tell me what you are making." src="assets/v7/dawn.webp" width="100%"></picture></p>
