@@ -66,7 +66,9 @@ Two private prototypes came along the way:
 
 I was a casino croupier, and I needed one place to practise with nothing around to distract me. So I built **CroupierMental**. It's one HTML file that works offline, with no dependencies. The app is in French, and [the source is public](https://github.com/Mino-06/MentalCROUPIER).
 
-**MINO HUB** is the bot I built for my Discord community of more than 5,000 members: a welcome in two languages, moderation, raid protection and daily backups. It runs on Node.js. I set up game servers too, so I can play with my viewers. Case Rush has its own bot, in Python, to look after the game's servers from Discord.
+**MINO HUB** is the bot I built for my Discord community of more than 5,000 members: a welcome in two languages, moderation, raid protection and daily backups. It runs on Node.js. Case Rush has its own bot, in Python, to look after the game's servers from Discord.
+
+**MINO Control** came from wanting to play with my viewers. I host my own Minecraft and Garry's Mod servers, and this is the panel I made to start them in one click and keep an eye on the whole machine. Node.js, SQLite, Linux.
 
 ## How I got here
 
